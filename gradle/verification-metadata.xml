@@ -96,7 +96,10 @@
             <trusting group="com.google.errorprone"/>
             <trusting group="com.google.googlejavaformat"/>
          </trusted-key>
-         <trusted-key id="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80" group="org.gradle.plugin"/>
+         <trusted-key id="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80">
+            <trusting group="io.github.gradle" name="gradle-org-conventions-plugin"/>
+            <trusting group="org.gradle.plugin"/>
+         </trusted-key>
          <trusted-key id="FA77DCFEF2EE6EB2DEBEDD2C012579464D01C06A">
             <trusting group="org.codehaus.plexus"/>
             <trusting group="^org[.]apache($|([.].*))" regex="true"/>
